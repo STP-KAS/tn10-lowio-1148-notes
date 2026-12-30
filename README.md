@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 # tn10-lowio-1148-notes
 
 | Folder / link | What is there |
@@ -56,3 +60,12 @@ Proposed test: [test/AB-TEST.md](test/AB-TEST.md) with [test/ab-template.csv](te
 - Master file: [kaspa-master-file README](https://github.com/STP-KAS/kaspa-master-file) (Live row: v2.1.0 tag `01b532e8`), [TN10-INCIDENT-2026-09-29](https://github.com/STP-KAS/kaspa-master-file/blob/main/TN10-INCIDENT-2026-09-29.md) (n0 IBD from an empty data dir)
 - Our logs: [tn-master FINDINGS](https://github.com/STP-KAS/tn-master/blob/main/FINDINGS.md), [LESSONS](https://github.com/STP-KAS/tn-master/blob/main/docs/LESSONS.md), [ADVICE-TO-DEVELOPERS 14](https://github.com/STP-KAS/tn-master/blob/main/ADVICE-TO-DEVELOPERS.md), [tn10-storm-2026-10-11 WRITE-UP](https://github.com/STP-KAS/tn10-storm-2026-10-11/blob/main/logs/WRITE-UP.md), [tn10-storm-2026-10-10 RESULTS](https://github.com/STP-KAS/tn10-storm-2026-10-10/blob/main/docs/RESULTS.md)
 - The 11 Oct storm summary in How item 4 is credited to Kaspa Pulse (@gokugalax, kaspapulse.com).
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
